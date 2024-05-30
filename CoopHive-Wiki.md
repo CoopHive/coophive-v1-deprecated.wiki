@@ -1,1 +1,1 @@
-# Coophive Wiki
+# Welcome
