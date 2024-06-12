@@ -7,4 +7,4 @@
 
 
 ## Processes
-- [Restart Network](./Restart Network)
+- [Restart Network](https://github.com/CoopHive/coophive/wiki/Network-Restart)
