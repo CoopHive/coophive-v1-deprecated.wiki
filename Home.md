@@ -1,5 +1,6 @@
 ## Projects
-- CLI & Go Backend
+- Go + Solidity Backend
+- CLI
 - JS SDK
 - Decentralized Vector Database
 - BOINC collaboration
