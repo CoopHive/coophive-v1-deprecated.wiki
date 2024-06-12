@@ -1,11 +1,11 @@
 ## Projects
-- Go + Solidity Backend
-- CLI
-- JS SDK
-- Decentralized Vector Database
-- BOINC collaboration
-- OLAS collaboration
+- [Go + Solidity Backend](./Go-Solidity-Backend)
+- [CLI](./CLI)
+- [JS SDK](./JS-SDK)
+- [Decentralized Vector Database](./Decentralized-Vector-Database)
+- [BOINC collaboration](./BOINC-Collaboration)
+- [OLAS collaboration](./OLAS-Collaboration)
 
 
 ## Processes
-- [Restart Network](./Network-Restart)
+- [Network Restart](./Network-Restart)
