@@ -1,5 +1,5 @@
 ## Projects
-- [Go + Solidity Backend](./Go-Solidity-Backend)
+- [Go + Solidity Backend](./Go---Solidity-Backend)
 - [CLI](./CLI)
 - [JS SDK](./JS-SDK)
 - [Decentralized Vector Database](./Decentralized-Vector-Database)
