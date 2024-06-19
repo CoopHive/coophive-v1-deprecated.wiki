@@ -4,7 +4,9 @@
 - [JS SDK](./JS-SDK)
 - [Decentralized Vector Database](./Decentralized-Vector-Database)
 - [BOINC collaboration](./BOINC-Collaboration)
+- [Gridcoin collaboration](./BOINC-Collaboration)
 - [OLAS collaboration](./OLAS-Collaboration)
+- [Fundraising](./Fundraising)
 
 
 ## Processes
