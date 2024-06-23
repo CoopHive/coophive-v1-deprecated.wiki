@@ -11,3 +11,5 @@
 
 ## Processes
 - [Network Restart](./Network-Restart)
+- [Making a Module](./Module-Creation)
+- [Setting Up Local Development](./Local-Development-Setup)
