@@ -1,1 +1,1 @@
-TODO
+Example module: https://github.com/CoopHive/coophive-module-marker
