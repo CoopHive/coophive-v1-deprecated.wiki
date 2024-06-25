@@ -1,1 +1,1 @@
-TODO
+See https://github.com/CoopHive/coophive/blob/main/ARCHITECTURE.md#local-development
